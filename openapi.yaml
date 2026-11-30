@@ -74,6 +74,19 @@ paths:
                 text:
                   type: string
                   description: The text to remove punctuation from
+                replacement:
+                  type: string
+                  description: >-
+                    What removed punctuation becomes: none (deleted, the
+                    default) or space, so well-known becomes well known instead
+                    of wellknown. Apostrophes inside words are always deleted
+                    (don't becomes dont)
+                keepNumbers:
+                  type: boolean
+                  description: >-
+                    Keep periods, commas and colons that sit between two digits,
+                    so 3.14, 1,000 and 5:30 survive; they are not counted as
+                    removed
               required:
                 - text
 components:
