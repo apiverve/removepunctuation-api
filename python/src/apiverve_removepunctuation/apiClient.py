@@ -24,7 +24,9 @@ class ValidationError(RemovepunctuationAPIClientError):
 class RemovepunctuationAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "text": {"type": "string", "required": True}
+        "text": {"type": "string", "required": True},
+        "replacement": {"type": "string", "required": False, "default": "none"},
+        "keepNumbers": {"type": "boolean", "required": False, "default": False}
     }
 
     # Format validation patterns
