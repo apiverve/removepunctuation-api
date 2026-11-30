@@ -50,6 +50,8 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [text] (required) - The text to remove punctuation from
+/// * [replacement] - What removed punctuation becomes: none (deleted, the default) or space, so well-known becomes well known instead of wellknown. Apostrophes inside words are always deleted (don't becomes dont)
+/// * [keepNumbers] - Keep periods, commas and colons that sit between two digits, so 3.14, 1,000 and 5:30 survive; they are not counted as removed
 class RemovepunctuationClient {
   final String apiKey;
   final String baseUrl;
@@ -58,6 +60,8 @@ class RemovepunctuationClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'text': ValidationRule(type: 'string', required: true),
+    'replacement': ValidationRule(type: 'string', required: false),
+    'keepNumbers': ValidationRule(type: 'boolean', required: false),
   };
 
   RemovepunctuationClient(this.apiKey, {

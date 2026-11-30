@@ -1,6 +1,6 @@
 name: apiverve_removepunctuation
 description: "Remove Punctuation strips punctuation marks from any submitted text string and returns the cleaned text. Paid plans add the total count and a list of every punctuation character removed."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/removepunctuation?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/removepunctuation-api/tree/main/dart
 
