@@ -27,7 +27,11 @@ use APIVerve\Removepunctuation\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['text' => 'Hello, world! How are you doing today? I\'m great - thanks for asking. This text has lots of punctuation: periods, commas, hyphens & more!']);
+$response = $client->execute([
+    'text' => 'Hello, World! How are you?',
+    'replacement' => 'none',
+    'keepNumbers' => true
+]);
 
 // Print the response
 print_r($response);

@@ -34,7 +34,9 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'text' => ['type' => 'string', 'required' => true]
+        'text' => ['type' => 'string', 'required' => true],
+        'replacement' => ['type' => 'string', 'required' => false],
+        'keepNumbers' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**
