@@ -67,7 +67,9 @@ namespace APIVerve.API.RemovePunctuation
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "text", new ValidationRule { Type = "string", Required = true } }
+            { "text", new ValidationRule { Type = "string", Required = true } },
+            { "replacement", new ValidationRule { Type = "string", Required = false } },
+            { "keepNumbers", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>
