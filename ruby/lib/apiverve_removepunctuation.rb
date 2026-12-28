@@ -4,6 +4,6 @@ require_relative "apiverve_removepunctuation/client"
 
 module APIVerve
   module Removepunctuation
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
